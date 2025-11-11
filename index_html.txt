@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+
+<html lang="en" xmlns="http://www.w3.org/1999/xhtml">
+<head>
+    <meta charset="utf-8" />
+    <title></title>
+</head>
+<body>
+    <form action="/" method="post">
+        <label> name</label>
+        <input type="text" name="name" placeholder="nofar" value="" />
+        <label> email</label>
+        <input type="email" name="name" value="" />
+        <label> password</label>
+        <input type="password" name="name" value="" />
+        <br />
+        <label>age: </label>
+        <input type="number" name="age" value="" />
+        <br />
+        <label>  <input type="radio" name="gender" value="" />male</label>
+        <label>  <input type="radio" name="gender" value="" />female</label>
+        <label>  <input type="checkbox" name="i agree" value="yes" />female</label>
+        <input type="file" name="docs" accept=".pdf,.docx" multiple />
+        <input type="color" name="favcolor" value="" />
+        <label>massage</label><br>
+        <textarea name="massage" rows="4" cols="30" placeholder=""> </textarea>                     
+    </form>
+
+</body>
+</html>
